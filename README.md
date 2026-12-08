@@ -6,6 +6,16 @@
 导出成结构化文件（CSV + JSON），并附带**字段解释、文件索引与数据质量报告**，
 方便直接接入本地数据集或其他记账软件。
 
+![wacai-jz-export](docs/images/poster.png)
+
+<p align="center">
+  <a href="https://github.com/uzipi/wacai_export">
+    <img src="docs/images/qrcode.png" width="150" alt="扫码访问项目仓库" />
+  </a>
+  <br />
+  <sub>扫码访问 <a href="https://github.com/uzipi/wacai_export">github.com/uzipi/wacai_export</a></sub>
+</p>
+
 > English summary: A dependency-free Python CLI that exports your own bookkeeping
 > records from the Wacai web app into CSV/JSON, complete with ID→name mappings,
 > a field dictionary, a file index and a data-quality report.
