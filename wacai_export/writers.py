@@ -72,7 +72,9 @@ class OutputWriter:
     def json(self, name: str, data: Any, description: str, rows: Optional[int] = None) -> str:
         """写 JSON（UTF-8、缩进 2、保留中文）。"""
         target = self.path(name)
-        with open(target, "w", encoding="utf-8") as fh:
+        # 固定 LF 换行：否则 Windows 生成 CRLF、Linux 生成 LF，
+        # 会导致文件字节数与 SHA256 跨平台不一致，CI 的 examples 校验必然失败
+        with open(target, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=2)
         if rows is None and isinstance(data, list):
             rows = len(data)
@@ -92,7 +94,7 @@ class OutputWriter:
         if not self.save_raw:
             return
         target = os.path.join(self.raw_dir, name)
-        with open(target, "w", encoding="utf-8") as fh:
+        with open(target, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(payload, fh, ensure_ascii=False, indent=2)
         self.raw_count += 1
 
@@ -132,7 +134,7 @@ class OutputWriter:
         """写出 index.json 与 INDEX.md。"""
         index = self.build_index(params, summary)
         target = self.path("index.json")
-        with open(target, "w", encoding="utf-8") as fh:
+        with open(target, "w", encoding="utf-8", newline="\n") as fh:
             json.dump(index, fh, ensure_ascii=False, indent=2)
         self.path("INDEX.md")
         with open(self.path("INDEX.md"), "w", encoding="utf-8", newline="\n") as fh:

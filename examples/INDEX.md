@@ -10,7 +10,7 @@
 
 | 文件 | 类型 | 行数 | 字节数 | 说明 |
 | --- | --- | --- | --- | --- |
-| `flows_raw.json` | JSON | 9 | 9957 | 接口原始流水对象数组，保留全部字段 |
+| `flows_raw.json` | JSON | 9 | 9515 | 接口原始流水对象数组，保留全部字段 |
 | `flows.csv` | CSV | 9 | 2728 | 一行一笔流水，含 ID 与中文解释 |
 | `categories.csv` | CSV | 7 | 459 | 分类树展开表 |
 | `accounts.csv` | CSV | 1 | 147 | 账户 ID 与中文名 |
@@ -19,8 +19,8 @@
 | `projects.csv` | CSV | 1 | 79 | 项目/标签 ID 与名称 |
 | `trade_targets.csv` | CSV | 1 | 100 | 交易对象（商家/往来对象）ID 与名称 |
 | `mappings.csv` | CSV | 26 | 1219 | 所有维度 ID→中文解释合并表（含类型编码） |
-| `data_quality.json` | JSON | — | 2333 | 映射覆盖率、未映射 ID 与统计校验 |
-| `export_stats.json` | JSON | — | 479 | 各账本各年份条数与请求次数 |
+| `data_quality.json` | JSON | — | 2230 | 映射覆盖率、未映射 ID 与统计校验 |
+| `export_stats.json` | JSON | — | 456 | 各账本各年份条数与请求次数 |
 | `FIELD_DICTIONARY.md` | Markdown | — | 9327 | 字段解释：CSV 列、原始字段、类型编码、接口参数 |
 | `field_dictionary.csv` | CSV | 100 | 9007 | 字段解释的机器可读版本 |
 
