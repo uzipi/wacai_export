@@ -7,15 +7,17 @@ name = "wacai-jz-export"
 version = "1.0.0"
 description = "导出挖财记账网页端个人流水数据的命令行工具（零依赖）"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.8"
 license = { text = "MIT" }
 keywords = ["wacai", "accounting", "export", "csv", "bookkeeping", "挖财", "记账"]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Topic :: Utilities",
