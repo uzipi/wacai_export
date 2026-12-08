@@ -1,0 +1,5 @@
+# 本项目零依赖：仅使用 Python 标准库（urllib / json / csv / gzip / argparse）。
+# 安装第三方包不是必需的，保留此文件仅为方便习惯 pip 的使用者。
+#
+# 如需开发环境（可选）：
+#   pip install -e ".[dev]"

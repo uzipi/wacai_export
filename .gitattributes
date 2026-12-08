@@ -1,0 +1,6 @@
+# 默认按文本处理，仓库内统一为 LF，避免跨平台换行差异
+* text=auto eol=lf
+
+# CSV 由 csv 模块固定输出 CRLF（Excel 友好），因此不做换行转换，
+# 保证 Windows / macOS / Linux 生成的字节完全一致（CI 会校验 examples/）
+*.csv -text

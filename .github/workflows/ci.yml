@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run unit tests (no network required)
+        run: python -m unittest discover -s tests -v
+
+      - name: Regenerate sample output and verify it matches committed examples
+        run: |
+          python tools/make_sample.py
+          git diff --exit-code -- examples/ || (echo "examples/ 与生成结果不一致，请重新运行 tools/make_sample.py 并提交" && exit 1)

@@ -1,0 +1,58 @@
+# ---------------------------------------------------------------------------
+# 导出数据与凭据（务必不要提交）
+# ---------------------------------------------------------------------------
+output/
+outputs/
+data/
+export/
+raw/
+*.token
+token.txt
+.env
+.env.*
+
+# 真实账目导出产物（含个人敏感信息）
+flows.csv
+flows_raw.json
+mappings.csv
+data_quality.json
+export_stats.json
+index.json
+INDEX.md
+FIELD_DICTIONARY.md
+field_dictionary.csv
+categories.csv
+accounts.csv
+books.csv
+members.csv
+projects.csv
+trade_targets.csv
+
+# 但保留仓库内的合成示例
+!examples/*.csv
+!examples/*.json
+!examples/*.md
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# 编辑器与系统
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
